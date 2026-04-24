@@ -1,245 +1,279 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Melvin Ivan Creado | Team Leader – Visa & Documentation</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Melvin Ivan Creado | Portfolio</title>
 
-  <!-- ===================== CSS ===================== -->
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
-    }
+<style>
+/* ================== GLOBAL ================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+}
 
-    body {
-      background-color: #f7f7f7;
-      color: #222;
-      line-height: 1.6;
-    }
+body {
+  background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+  color: #222;
+  line-height: 1.7;
+  scroll-behavior: smooth;
+}
 
-    a {
-      color: #111;
-      text-decoration: none;
-    }
+/* ================== HEADER ================== */
+header {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #667eea, #764ba2);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  animation: fadeIn 1.2s ease;
+}
 
-    /* Header / Hero */
-    header {
-      background: #0f0f0f;
-      color: #ffffff;
-      text-align: center;
-      padding: 90px 20px;
-    }
+header h1 {
+  font-size: 3rem;
+  letter-spacing: 1px;
+}
 
-    header h1 {
-      font-size: 2.6rem;
-      letter-spacing: 1px;
-    }
+header p {
+  margin-top: 12px;
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
 
-    header p {
-      margin-top: 10px;
-      font-size: 1.1rem;
-      opacity: 0.85;
-    }
+/* ================== SECTIONS ================== */
+.section {
+  max-width: 1100px;
+  margin: 80px auto;
+  padding: 0 25px;
+  animation: slideUp 1s ease;
+}
 
-    /* Sections */
-    .section {
-      max-width: 1000px;
-      margin: 60px auto;
-      padding: 0 20px;
-    }
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: #4b3fbf;
+  position: relative;
+}
 
-    .section h2 {
-      font-size: 1.6rem;
-      margin-bottom: 25px;
-      border-bottom: 2px solid #ddd;
-      display: inline-block;
-      padding-bottom: 6px;
-    }
+.section h2::after {
+  content: "";
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  display: block;
+  margin-top: 8px;
+  border-radius: 3px;
+}
 
-    .section p {
-      margin-bottom: 15px;
-    }
+/* ================== CARDS ================== */
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 28px;
+  margin-bottom: 28px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: all 0.35s ease;
+}
 
-    /* Cards */
-    .card {
-      background: #ffffff;
-      padding: 25px;
-      margin-bottom: 25px;
-      border-radius: 6px;
-      box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
-    }
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.12);
+}
 
-    .card h3 {
-      margin-bottom: 5px;
-      font-size: 1.2rem;
-    }
+.card h3 {
+  font-size: 1.4rem;
+  color: #333;
+}
 
-    .role {
-      font-weight: 600;
-      margin-bottom: 5px;
-    }
+.role {
+  font-weight: 600;
+  color: #764ba2;
+}
 
-    .duration {
-      font-size: 0.9rem;
-      color: #555;
-      margin-bottom: 10px;
-    }
+.duration {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 12px;
+}
 
-    ul {
-      margin-left: 20px;
-    }
+ul {
+  margin-left: 20px;
+}
 
-    ul li {
-      margin-bottom: 8px;
-    }
+ul li {
+  margin-bottom: 8px;
+}
 
-    /* Skills */
-    .skills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 10px;
-    }
+/* ================== SKILLS ================== */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
 
-    .skills span {
-      background: #0f0f0f;
-      color: #ffffff;
-      padding: 8px 14px;
-      border-radius: 20px;
-      font-size: 0.85rem;
-    }
+.skills span {
+  padding: 10px 18px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  animation: popIn 0.6s ease;
+  transition: transform 0.2s ease;
+}
 
-    /* Contact */
-    .contact p {
-      font-size: 1rem;
-      margin-bottom: 10px;
-    }
+.skills span:hover {
+  transform: scale(1.08);
+}
 
-    /* Footer */
-    footer {
-      text-align: center;
-      padding: 25px;
-      background: #eaeaea;
-      font-size: 0.85rem;
-    }
+/* ================== CONTACT ================== */
+.contact-card {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  border-radius: 16px;
+  padding: 35px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
 
-    /* Responsive */
-    @media (max-width: 768px) {
-      header h1 {
-        font-size: 2rem;
-      }
-    }
-  </style>
+.contact-card p {
+  font-size: 1.05rem;
+  margin-bottom: 12px;
+}
+
+/* ================== FOOTER ================== */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #1f1f1f;
+  color: #bbb;
+  font-size: 0.85rem;
+}
+
+/* ================== ANIMATIONS ================== */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes popIn {
+  from { transform: scale(0.85); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* ================== RESPONSIVE ================== */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2.2rem;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <!-- ===================== HEADER ===================== -->
-  <header>
+<!-- ================== HERO ================== -->
+<header>
+  <div>
     <h1>Melvin Ivan Creado</h1>
     <p>Team Leader – Visa & Documentation</p>
     <p>Mumbai, India</p>
-  </header>
+  </div>
+</header>
 
-  <!-- ===================== ABOUT ===================== -->
-  <section class="section">
-    <h2>About Me</h2>
-    <p>
-      I am a dedicated and experienced professional with over 17 years of experience
-      in the hospitality and visa documentation industry. Currently serving as a
-      Team Leader at Carnival Support Services India Pvt. Ltd., I specialize in
-      international visa processing, consular coordination, and team management.
-    </p>
-    <p>
-      I am committed to delivering accuracy, efficiency, and compliance while
-      adapting to evolving global visa regulations and technologies.
-    </p>
-  </section>
+<!-- ================== ABOUT ================== -->
+<section class="section">
+  <h2>About Me</h2>
+  <p>
+    I am a seasoned professional with over 17 years of experience in the hospitality
+    and visa documentation industry. Currently working as a Team Leader at Carnival
+    Support Services India Pvt. Ltd., I specialize in end-to-end international visa
+    processing, embassy coordination, and team leadership.
+  </p>
+</section>
 
-  <!-- ===================== EXPERIENCE ===================== -->
-  <section class="section">
-    <h2>Professional Experience</h2>
+<!-- ================== EXPERIENCE ================== -->
+<section class="section">
+  <h2>Professional Experience</h2>
 
-    <div class="card">
-      <h3>Carnival Support Services India Pvt. Ltd.</h3>
-      <div class="role">Team Leader – Visa & Documentation</div>
-      <div class="duration">December 2007 – Present</div>
-      <ul>
-        <li>Managing US C1/D and B1/B2 visa applications for cruise ship crew.</li>
-        <li>Scheduling online US visa appointments and briefing applicants.</li>
-        <li>Handling Schengen visas and Australian MCV & Transit visas.</li>
-        <li>Regular coordination with Consulates and Embassies.</li>
-        <li>Leading and monitoring a team of 7 logistics coordinators.</li>
-        <li>Preparing monthly operational and performance reports.</li>
-      </ul>
-    </div>
-
-    <div class="card">
-      <h3>P&O Cruises</h3>
-      <div class="role">Laundry Operative</div>
-      <div class="duration">February 2005 – November 2007</div>
-    </div>
-
-    <div class="card">
-      <h3>Hotel Le Royal Meridien</h3>
-      <div class="role">Bell Boy</div>
-      <div class="duration">May 2003 – January 2005</div>
-    </div>
-
-    <div class="card">
-      <h3>Design Centre</h3>
-      <div class="role">Fitter – Machine Assembler</div>
-      <div class="duration">August 1998 – December 2002</div>
-    </div>
-  </section>
-
-  <!-- ===================== EDUCATION ===================== -->
-  <section class="section">
-    <h2>Education & Qualifications</h2>
+  <div class="card">
+    <h3>Carnival Support Services India Pvt. Ltd.</h3>
+    <div class="role">Team Leader – Visa & Documentation</div>
+    <div class="duration">Dec 2007 – Present</div>
     <ul>
-      <li>ITI Fitter Course (74.57%) – St. Joseph Industrial Training Institute, Mumbai</li>
-      <li>HSC (63.33%) – Maharashtra State Board</li>
-      <li>SSC (63.71%) – St. Francis Xavier’s High School, Mumbai</li>
+      <li>Handling US C1/D & B1/B2 visas for cruise ship crew.</li>
+      <li>Managing Schengen and Australian MCV visa processing.</li>
+      <li>Liaising with global embassies and consulates.</li>
+      <li>Leading a team of 7 logistics coordinators.</li>
+      <li>Preparing compliance and monthly performance reports.</li>
     </ul>
-  </section>
+  </div>
 
-  <!-- ===================== SKILLS ===================== -->
-  <section class="section">
-    <h2>Core Skills</h2>
-    <div class="skills">
-      <span>Visa Documentation</span>
-      <span>US C1/D & B1/B2 Visas</span>
-      <span>Schengen Visa Processing</span>
-      <span>Australian MCV</span>
-      <span>Embassy Coordination</span>
-      <span>Team Leadership</span>
-      <span>Operational Reporting</span>
-      <span>Client Briefings</span>
-      <span>Compliance Management</span>
-    </div>
-  </section>
+  <div class="card">
+    <h3>P&O Cruises</h3>
+    <div class="role">Laundry Operative</div>
+    <div class="duration">Feb 2005 – Nov 2007</div>
+  </div>
 
-  <!-- ===================== CONTACT ===================== -->
-  <section class="section contact">
-    <h2>Contact</h2>
+  <div class="card">
+    <h3>Hotel Le Royal Meridien</h3>
+    <div class="role">Bell Boy</div>
+    <div class="duration">May 2003 – Jan 2005</div>
+  </div>
+</section>
+
+<!-- ================== EDUCATION ================== -->
+<section class="section">
+  <h2>Education & Qualifications</h2>
+  <ul>
+    <li>ITI Fitter – St. Joseph ITI, Mumbai (74.57%)</li>
+    <li>HSC – Maharashtra State Board (63.33%)</li>
+    <li>SSC – St. Francis Xavier’s High School (63.71%)</li>
+  </ul>
+</section>
+
+<!-- ================== SKILLS ================== -->
+<section class="section">
+  <h2>Core Skills</h2>
+  <div class="skills">
+    <span>Visa Documentation</span>
+    <span>US C1/D & B1/B2</span>
+    <span>Schengen Visas</span>
+    <span>Australian MCV</span>
+    <span>Embassy Coordination</span>
+    <span>Team Leadership</span>
+    <span>Compliance Management</span>
+    <span>Client Briefings</span>
+  </div>
+</section>
+
+<!-- ================== CONTACT ================== -->
+<section class="section">
+  <h2>Contact</h2>
+  <div class="contact-card">
     <p>Email: creado.melvin1977@gmail.com</p>
     <p>Phone: +91 99872 94536</p>
     <p>Location: Mumbai, India</p>
-  </section>
+  </div>
+</section>
 
-  <!-- ===================== FOOTER ===================== -->
-  <footer>
-    © 2026 Melvin Ivan Creado. All Rights Reserved.
-  </footer>
+<!-- ================== FOOTER ================== -->
+<footer>
+  © 2026 Melvin Ivan Creado • Built with HTML, CSS & JS
+</footer>
 
-  <!-- ===================== JS ===================== -->
-  <script>
-    // Minimal JS placeholder for future enhancements
-    console.log("Melvin Creado Portfolio Loaded");
-  </script>
+<script>
+  console.log("Colourful animated portfolio loaded successfully");
+</script>
 
 </body>
 </html>
+``
